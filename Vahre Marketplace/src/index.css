@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Vahre Marketplace Design System - Luxe, Culture, Connection */
+
+@layer base {
+  :root {
+    /* Brand Colors - HSL */
+    --vahre-indigo: 251 68% 27%; /* #20126B */
+    --vahre-blue: 221 100% 65%; /* #4C7DFF */
+    --vahre-grey: 240 33% 98%; /* #F9F9FB */
+
+    /* Design System Tokens */
+    --background: 240 33% 98%;
+    --foreground: 251 68% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 251 68% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 251 68% 12%;
+
+    --primary: 251 68% 27%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 221 100% 65%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 240 33% 98%;
+    --muted-foreground: 251 15% 45%;
+
+    --accent: 221 100% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 251 20% 90%;
+    --input: 251 20% 90%;
+    --ring: 251 68% 27%;
+
+    --radius: 0.75rem;
+
+    /* Luxe Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(251 68% 27%), hsl(251 68% 35%));
+    --gradient-accent: linear-gradient(135deg, hsl(221 100% 65%), hsl(221 100% 75%));
+    --gradient-luxe: linear-gradient(180deg, hsl(251 68% 27%), hsl(251 68% 20%));
+
+    /* Elegant Shadows */
+    --shadow-soft: 0 4px 24px -4px hsl(251 68% 27% / 0.08);
+    --shadow-medium: 0 8px 40px -8px hsl(251 68% 27% / 0.12);
+    --shadow-luxe: 0 20px 60px -12px hsl(251 68% 27% / 0.2);
+
+    /* Smooth Transitions */
+    --transition-elegant: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 251 68% 27%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 33% 98%;
+    --sidebar-accent-foreground: 251 68% 27%;
+    --sidebar-border: 251 20% 90%;
+    --sidebar-ring: 221 100% 65%;
+    --font-sans: Manrope, ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+  }
+
+  .dark {
+    --background: 251 68% 8%;
+    --foreground: 240 33% 98%;
+
+    --card: 251 68% 12%;
+    --card-foreground: 240 33% 98%;
+
+    --popover: 251 68% 12%;
+    --popover-foreground: 240 33% 98%;
+
+    --primary: 240 33% 98%;
+    --primary-foreground: 251 68% 27%;
+
+    --secondary: 221 100% 65%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 251 40% 15%;
+    --muted-foreground: 240 20% 70%;
+
+    --accent: 221 100% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 240 33% 98%;
+
+    --border: 251 40% 20%;
+    --input: 251 40% 20%;
+    --ring: 221 100% 65%;
+
+    --sidebar-background: 251 68% 8%;
+    --sidebar-foreground: 240 33% 98%;
+    --sidebar-primary: 221 100% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 251 40% 15%;
+    --sidebar-accent-foreground: 240 33% 98%;
+    --sidebar-border: 251 40% 20%;
+    --sidebar-ring: 221 100% 65%;
+    --font-sans: Manrope, ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    font-feature-settings: 'kern' 1, 'liga' 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
